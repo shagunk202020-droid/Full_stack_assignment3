@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sunrise Public School</title>
+
+    <link rel="stylesheet" href="tut.css">
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <div class="topbar">
+        <span>Phone: +91 98765 43210</span>
+        <span>Email: info@sunriseschool.example</span>
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h2 class="logo">Sunrise Public School</h2>
+
+        <nav id="navbar">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#classes">Classes</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="menuBtn" class="menu-btn">☰</button>
+
+        <!-- Dark Light Button -->
+        <button id="themeBtn" class="theme-btn">☀️</button>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Learning Today, Leading Tomorrow</h1>
+
+            <p>
+                A caring school where every child is encouraged
+                to learn, grow and shine.
+            </p>
+
+            <a class="button" href="#contact">
+                Contact Us
+            </a>
+
+            <button class="admission-btn" id="admissionBtn">
+                Apply for Admission
+            </button>
+
+        </div>
+
+
+        <div class="admission">
+
+            <h3>Admissions Open</h3>
+
+            <p>Session 2026-27</p>
+
+            <p>Nursery to Class 12</p>
+
+            <button id="admissionInfo">
+                View Details
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="stat">
+            <h3 class="counter" data-target="25">0</h3>
+            <p>Years of Experience</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="counter" data-target="1500">0</h3>
+            <p>Students</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="counter" data-target="80">0</h3>
+            <p>Teachers</p>
+        </div>
+
+        <div class="stat">
+            <h3 class="counter" data-target="100">0</h3>
+            <p>Board Results</p>
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="section">
+
+        <h2>About Our School</h2>
+
+        <p>
+            Sunrise Public School was started with one simple idea:
+            every child can succeed with the right guidance.
+            Our teachers focus on studies, sports, art and good values
+            so that students grow into confident people.
+        </p>
+
+    </section>
+
+
+    <!-- ================= CLASSES ================= -->
+
+    <section id="classes" class="section light-blue">
+
+        <h2>Our Classes</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Primary</h3>
+
+                <p>Nursery to Class 5</p>
+
+                <p>
+                    Learning through play, stories and activities.
+                </p>
+
+                <button class="learnBtn">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Middle School</h3>
+
+                <p>Class 6 to Class 8</p>
+
+                <p>
+                    Strong basics in Maths, Science and English.
+                </p>
+
+                <button class="learnBtn">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Senior School</h3>
+
+                <p>Class 9 to Class 12</p>
+
+                <p>
+                    Science, Commerce and Arts streams.
+                </p>
+
+                <button class="learnBtn">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FACILITIES ================= -->
+
+    <section id="facilities" class="section">
+
+        <h2>Facilities</h2>
+
+        <ul class="facility-list">
+
+            <li>Smart classrooms</li>
+            <li>Science and computer labs</li>
+            <li>Big library</li>
+            <li>Playground and sports court</li>
+            <li>Safe school buses</li>
+            <li>CCTV security</li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- ================= NOTICE BOARD ================= -->
+
+    <section id="notices" class="section light-blue">
+
+        <h2>Notice Board</h2>
+
+        <ul class="notice-list">
+
+            <li>
+                <b>10 Oct:</b>
+                Parent-Teacher Meeting for all classes
+            </li>
+
+            <li>
+                <b>25 Oct:</b>
+                Annual Sports Day
+            </li>
+
+            <li>
+                <b>05 Nov:</b>
+                Winter break begins
+            </li>
+
+            <li>
+                <b>15 Nov:</b>
+                Last date for admission forms
+            </li>
+
+        </ul>
+
+        <button id="noticeBtn" class="notice-btn">
+            View Latest Notice
+        </button>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="section">
+
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <label>Your name:</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+            >
+
+
+            <label>Email:</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+
+            <label>Message:</label>
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Write your message here"
+            ></textarea>
+
+
+            <button type="submit">
+                Send Message
+            </button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-columns">
+
+            <div>
+
+                <h3>Sunrise Public School</h3>
+
+                <p>
+                    Learning Today, Leading Tomorrow
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Address</h3>
+
+                <p>
+                    Main Road, Your City,<br>
+                    India
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h3>Office Hours</h3>
+
+                <p>
+                    Monday to Saturday<br>
+                    8 am to 3 pm
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="copy">
+            &copy; 2026 Sunrise Public School.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button id="topBtn" class="top-btn">
+        ↑
+    </button>
+
+
+    <!-- ================= POPUP ================= -->
+
+    <div id="popup" class="popup">
+
+        <div class="popup-content">
+
+            <span id="closePopup" class="close">
+                &times;
+            </span>
+
+            <h2>Sunrise Public School</h2>
+
+            <p id="popupText">
+                Welcome to Sunrise Public School!
+            </p>
+
+            <button id="popupOk">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
